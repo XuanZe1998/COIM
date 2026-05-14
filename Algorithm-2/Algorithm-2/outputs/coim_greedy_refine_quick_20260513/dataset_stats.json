@@ -1,0 +1,46 @@
+{
+  "rows": [
+    {
+      "split": "train",
+      "nodes": 256,
+      "raw_edges": 4066,
+      "snapshot_edges": 4066,
+      "snapshots": 6,
+      "communities": 8,
+      "boundary_nodes": 221,
+      "boundary_ratio": 0.863281,
+      "positive_edge_ratio": 0.944417,
+      "negative_edge_ratio": 0.055583,
+      "time_start": 1289241911.72836,
+      "time_end": 1371015378.04451
+    },
+    {
+      "split": "valid",
+      "nodes": 256,
+      "raw_edges": 1355,
+      "snapshot_edges": 1355,
+      "snapshots": 6,
+      "communities": 8,
+      "boundary_nodes": 155,
+      "boundary_ratio": 0.605469,
+      "positive_edge_ratio": 0.952768,
+      "negative_edge_ratio": 0.047232,
+      "time_start": 1371019530.53348,
+      "time_end": 1393645445.30223
+    },
+    {
+      "split": "test",
+      "nodes": 256,
+      "raw_edges": 1355,
+      "snapshot_edges": 1355,
+      "snapshots": 6,
+      "communities": 8,
+      "boundary_nodes": 122,
+      "boundary_ratio": 0.476562,
+      "positive_edge_ratio": 0.882657,
+      "negative_edge_ratio": 0.117343,
+      "time_start": 1393815931.36983,
+      "time_end": 1453612481.64729
+    }
+  ]
+}

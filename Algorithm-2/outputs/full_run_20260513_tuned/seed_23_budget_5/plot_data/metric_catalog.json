@@ -1,0 +1,55 @@
+{
+  "budget_x": "budget",
+  "time_x": "step",
+  "training_x": "episode",
+  "ablation_x": "method_index with method name in x_label",
+  "budget_metrics": [
+    "net_opinion_score",
+    "positive_score",
+    "negative_score",
+    "active_nodes",
+    "mean_opinion",
+    "fairness_deviation",
+    "community_coverage",
+    "boundary_seed_ratio",
+    "avg_stability",
+    "competitive_net_opinion_score",
+    "competitive_positive_score",
+    "competitive_negative_score",
+    "competitive_active_nodes",
+    "competitive_fairness_deviation",
+    "competitive_community_coverage",
+    "competitive_boundary_seed_ratio",
+    "competitive_avg_stability"
+  ],
+  "time_metrics": [
+    "net_opinion_score",
+    "positive_score",
+    "negative_score",
+    "active_nodes",
+    "mean_opinion",
+    "fairness_deviation",
+    "stability"
+  ],
+  "training_metrics": [
+    "reward",
+    "sep_loss",
+    "sep_acc_at_k",
+    "sep_auc",
+    "sep_ndcg_at_k",
+    "actor_loss",
+    "critic_loss",
+    "entropy",
+    "mix_kl",
+    "meta_loss"
+  ],
+  "ablation_metrics": [
+    "net_opinion_score",
+    "positive_score",
+    "negative_score",
+    "fairness_deviation",
+    "community_coverage",
+    "boundary_seed_ratio",
+    "avg_stability"
+  ]
+}

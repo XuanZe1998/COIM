@@ -1,0 +1,3 @@
+method,budget,runs,net_opinion_score_mean,net_opinion_score_std,positive_score_mean,positive_score_std,negative_score_mean,negative_score_std,fairness_deviation_mean,fairness_deviation_std,active_nodes_mean,active_nodes_std
+PE-PPO-SEP-CBC,5,1,36.247347831726074,0.0,44.80960464477539,0.0,8.562256813049316,0.0,0.09736523777246475,0.0,146.0,0.0
+PE-PPO-SEP-CBC,10,1,39.75125789642334,0.0,48.313514709472656,0.0,8.562256813049316,0.0,0.09401419013738632,0.0,151.0,0.0

@@ -1,0 +1,26 @@
+dataset_path: ../datasets/soc-sign-bitcoinotc.csv
+output_dir: outputs/pe_ppo_sep_cbc
+
+max_nodes: 1024
+num_snapshots: 6
+horizon: 6
+budget: 20
+budget_values: [5, 10, 20, 50, 100]
+random_seeds: [7, 11, 19, 23, 29]
+
+target_communities: 8
+community_update_interval: 2
+
+hidden_dim: 64
+graph_layers: 2
+history_len: 4
+transformer_heads: 4
+transformer_layers: 1
+
+train_episodes: 30
+ppo_epochs: 6
+policy_lr: 0.0015
+sep_lr: 0.0008
+
+opponent_strategy: mixed
+device: cpu
